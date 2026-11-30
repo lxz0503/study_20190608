@@ -79,7 +79,7 @@ matplotlib==3.5.3
 matplotlib-inline==0.1.6
 minio==7.1.9
 missingno==0.5.1
-mistune==2.0.4
+mistune==3.3.4
 multimethod==1.8
 namedlist==1.8
 nbclient==0.6.7
