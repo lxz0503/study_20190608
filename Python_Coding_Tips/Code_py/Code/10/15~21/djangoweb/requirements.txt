@@ -1,4 +1,4 @@
-Django==2.2
+Django==5.2.20
 celery==4.3.0
 eventlet==0.24.1
 channels==2.2.0
