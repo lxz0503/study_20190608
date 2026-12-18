@@ -5,7 +5,7 @@ autopep8==1.7.0
 beautifulsoup4==4.11.1
 charset-normalizer==2.0.7
 
-Jinja2==3.1.1
+Jinja2==3.1.6
 
 jsonpath==0.82
 jsonpath-rw==1.4.0
