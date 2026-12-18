@@ -1,6 +1,6 @@
 Django==2.2
 celery==4.3.0
-eventlet==0.24.1
+eventlet==0.40.3
 channels==2.2.0
 channels-redis==2.4.0
 jieba==0.39
